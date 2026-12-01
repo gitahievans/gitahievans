@@ -2,7 +2,7 @@
 
 # Evans Gitahi
 
-**DevOps Engineer & Full-Stack Developer**<br>
+**Full-Stack Developer & DevOps Engineer**<br>
 Infrastructure Reliability &middot; CI/CD &middot; Container Orchestration
 
 [![Email](https://img.shields.io/badge/Email-evanygk%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:evanygk@gmail.com)
